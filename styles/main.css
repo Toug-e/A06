@@ -11,15 +11,17 @@ body {
 
 h1 {
     font-size: 150%;
+    color: #000000;
 }
 
 h2 {
     font-size: 130%;
-    color: #eeeeee;
+    color: #000000;
 }
 
 h3 {
     font-size: 105%;
+    color: #000000;
 }
  
 header{
